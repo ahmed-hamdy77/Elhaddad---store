@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>الحداد | الصفحة الرئيسية</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:'Cairo',sans-serif;
+    }
+
+    body{
+      background:#f5f7fa;
+    }
+
+    header{
+      background:#fff;
+      padding:20px 8%;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      box-shadow:0 2px 15px rgba(0,0,0,0.08);
+      position:sticky;
+      top:0;
+    }
+
+    .logo{
+      font-size:30px;
+      font-weight:800;
+      color:#0d6efd;
+    }
+
+    nav a{
+      text-decoration:none;
+      margin-right:20px;
+      color:#333;
+      font-weight:600;
+    }
+
+    nav a:hover{
+      color:#0d6efd;
+    }
+
+    .hero{
+      padding:100px 8%;
+      text-align:center;
+    }
+
+    .hero h1{
+      font-size:50px;
+      margin-bottom:15px;
+    }
+
+    .hero p{
+      color:#666;
+      font-size:18px;
+      line-height:2;
+    }
+
+    .btn{
+      display:inline-block;
+      margin-top:25px;
+      padding:14px 30px;
+      background:#0d6efd;
+      color:#fff;
+      border-radius:12px;
+      text-decoration:none;
+    }
+
+    .section{
+      padding:80px 8%;
+    }
+
+    .title{
+      text-align:center;
+      margin-bottom:40px;
+      font-size:35px;
+    }
+
+    .contact{
+      background:#fff;
+      padding:50px;
+      border-radius:20px;
+      max-width:700px;
+      margin:auto;
+      box-shadow:0 5px 20px rgba(0,0,0,0.08);
+    }
+
+    input,textarea{
+      width:100%;
+      padding:15px;
+      margin-bottom:15px;
+      border:1px solid #ddd;
+      border-radius:10px;
+      outline:none;
+    }
+
+    textarea{
+      height:150px;
+      resize:none;
+    }
+
+    button{
+      width:100%;
+      padding:15px;
+      border:none;
+      background:#0d6efd;
+      color:#fff;
+      border-radius:10px;
+      font-size:16px;
+      cursor:pointer;
+    }
+
+    footer{
+      text-align:center;
+      padding:20px;
+      background:#fff;
+      margin-top:50px;
+      color:#666;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- NAV -->
+  <header>
+    <div class="logo">الحداد</div>
+
+    <nav>
+      <a href="index.html">الرئيسية</a>
+      <a href="products.html">المنتجات</a>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <div class="hero">
+    <h1>أهلاً بيك في متجر الحداد</h1>
+    <p>أفضل الأدوات المنزلية بجودة عالية وأسعار مناسبة لكل بيت</p>
+
+    <a class="btn" href="products.html">تصفح المنتجات</a>
+  </div>
+
+  <!-- CONTACT -->
+  <div class="section">
+    <h2 class="title">تواصل معنا</h2>
+
+    <div class="contact">
+
+      <form>
+        <input type="text" placeholder="الاسم">
+        <input type="email" placeholder="البريد الإلكتروني">
+        <textarea placeholder="اكتب رسالتك"></textarea>
+        <button>إرسال</button>
+      </form>
+
+    </div>
+  </div>
+
+  <footer>
+    © 2026 متجر الحداد
+  </footer>
+
+</body>
+</html>
